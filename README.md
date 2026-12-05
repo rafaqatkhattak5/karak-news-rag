@@ -14,6 +14,6 @@ A RAG (Retrieval-Augmented Generation) chatbot that answers questions about loca
 Python, FastAPI, ChromaDB, Gemini API, HTML/CSS/JS (glass UI)
 
 ## Run
-```bash
+pip install -r requirements.txt
+export GEMINI_API_KEY="your-key"
 uvicorn app:app --reload
-```
