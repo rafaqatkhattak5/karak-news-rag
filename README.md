@@ -2,7 +2,7 @@
 
 A RAG (Retrieval-Augmented Generation) chatbot that answers questions about local Karak news.
 
-![Karak News AI chat](1000206605.jpg)
+![Karak News AI chat](IMG_1234.jpg)
 
 ## How it works
 1. News (headline + body) is converted to embeddings with Gemini (`gemini-embedding-001`)
